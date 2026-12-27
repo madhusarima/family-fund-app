@@ -1,0 +1,17 @@
+{
+  "name": "Family Fund App",
+  "short_name": "Family Fund",
+  "description": "Shared family contribution pool and expenditure tracker for Mother's care.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#115e59",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

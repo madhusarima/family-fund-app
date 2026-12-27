@@ -1,0 +1,6 @@
+# Keep live SQLite database and temp files out of Git
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+.DS_Store
+Thumbs.db
