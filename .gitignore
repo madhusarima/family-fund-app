@@ -2,5 +2,8 @@
 data/*.sqlite
 data/*.sqlite-wal
 data/*.sqlite-shm
+family-fund-app/data/*.sqlite
+family-fund-app/data/*.sqlite-wal
+family-fund-app/data/*.sqlite-shm
 .DS_Store
 Thumbs.db
